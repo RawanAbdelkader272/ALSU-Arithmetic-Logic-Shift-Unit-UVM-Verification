@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------- QuestaSim
+work/
+*.wlf
+wlf*
+transcript
+*.vstf
+*.cr.mti
+*.mpf
+*.mpf_new
+modelsim.ini
+covhtmlreport/
+certe_dump.xml
+*.dbg
+# coverage databases are binary and tool-version specific; the text reports are kept
+*.ucdb
+
+# ------------------------------------------------------------------ editors
+.vscode/
+*.swp
+*.bak
+.DS_Store
+Thumbs.db

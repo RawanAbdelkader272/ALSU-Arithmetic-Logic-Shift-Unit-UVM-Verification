@@ -225,7 +225,7 @@ The 70,001 transactions are 1 reset item, 10,000 random items from phase 1, and 
 ## 8. Project Structure
 
 ```
-alsu_sr_uvm/
+ALSU-Arithmetic-Logic-Shift-Unit-UVM-Verification/
 ├── ALSU.v                    # DUT (instantiates shift_reg)
 ├── shift_reg.v               # Combinational shift register
 ├── alsu_shared_pkg.sv        # ALSU enums and parameters
