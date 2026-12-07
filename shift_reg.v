@@ -1,10 +1,4 @@
-////////////////////////////////////////////////////////////////////////////////
-// Author: Kareem Waseem
-// Course: Digital Verification using SV & UVM
-//
-// Description: Shift register Design (combinational - clock and reset removed)
-// 
-////////////////////////////////////////////////////////////////////////////////
+// Shift register: combinational 1-bit shift / rotate (no clock, no reset)
 module shift_reg (serial_in, direction, mode, datain, dataout);
 input serial_in, direction, mode;
 input [5:0] datain;

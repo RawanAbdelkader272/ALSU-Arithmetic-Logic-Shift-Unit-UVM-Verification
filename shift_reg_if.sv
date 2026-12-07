@@ -1,10 +1,4 @@
-////////////////////////////////////////////////////////////////////////////////
-// Author: Kareem Waseem
-// Course: Digital Verification using SV & UVM
-//
-// Description: Shift register Interface (no clock, no reset)
-// 
-////////////////////////////////////////////////////////////////////////////////
+// Shift register interface (no clock, no reset)
 interface shift_reg_if ();
   logic serial_in, direction, mode;
   logic [5:0] datain, dataout;
