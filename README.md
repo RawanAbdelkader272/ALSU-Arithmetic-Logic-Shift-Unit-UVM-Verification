@@ -2,6 +2,8 @@
 
 UVM-based verification of a sequential 3-bit signed **Arithmetic Logic Shift Unit (ALSU)** that contains an internal **shift register**. The testbench has two environments: an active ALSU environment that drives the design, and a passive shift register environment that only monitors the shift register interface.
 
+Course project, Digital Verification using SV & UVM.
+
 ---
 
 ## 1. Design Under Test
